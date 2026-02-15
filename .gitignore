@@ -1,0 +1,31 @@
+
+
+# Байт-скомпилированные файлы Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Файлы временные и кэш
+*.log
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Виртуальное окружение
+venv/
+env/
+ENV/
+.venv/
+.env/
+.ENV/
+
+# Конфигурационные файлы с чувствительными данными
+config.py
+.env
+.env.local
+.env.*.local
+
+# Файлы IDE
+.vscode/
+.idea/
